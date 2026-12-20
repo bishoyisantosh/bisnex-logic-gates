@@ -1,0 +1,1 @@
+const a=require('node:assert/strict');const F=(g,x,y)=>({AND:x&y,OR:x|y,XOR:x^y,NAND:1-(x&y),NOR:1-(x|y),'NOT A':1-x})[g];a.equal(F('AND',1,0),0);a.equal(F('XOR',1,0),1);a.equal(F('NAND',1,1),0);a.equal(F('NOR',0,0),1);a.equal(F('NOT A',0,1),1);console.log('Tests passed');
